@@ -1,0 +1,16 @@
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#color-box {
+    width: 250px;
+    height: 250px;
+    background-color: aqua;
+    margin: 20px auto;
+}
+
+#change-color-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+}
